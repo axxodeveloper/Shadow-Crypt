@@ -8,7 +8,12 @@ ShadowCrypt is a secure text encryption and decryption tool built with PyQt6. It
 
 ## Preview 
 
-![[ShadowCrypt/preview.png|565]]
+
+<img width="799" height="602" alt="preview" src="https://github.com/user-attachments/assets/009dc85a-f032-4bf2-a947-d4313b12ca6b" />
+
+<br>
+
+https://github.com/user-attachments/assets/0c24ad69-7b6e-4970-9807-48021b0a9c6a
 
 
 ## Features
